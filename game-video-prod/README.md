@@ -2,7 +2,7 @@
 
 **游戏评测与推荐视频全流程生产**（李三两Owl 视频号）
 
-脚本 → 标题 → 封面方案 → HyperFrames 合成 → 成片 MP4。兼容 **Claude Code 与 Codex**（`agents/openai.yaml` 提供 Codex 元数据，安装脚本自动同步到 `~/.codex/skills/`）。
+脚本 → 标题与封面 → 本地配音或沿用已有音轨 → HyperFrames 合成 → 成片 MP4。兼容 **Claude Code 与 Codex**（`agents/openai.yaml` 提供 Codex 元数据，安装脚本自动同步到 `~/.codex/skills/`）。
 
 ## 用途
 - 输入：`video-projects/<游戏名>/raw/` 下的游戏录屏 + 用户口述观点/笔记
@@ -14,6 +14,7 @@
 - 深度评测脚本（8-12 分钟结构、策划视角）与 B 站发现型推荐开场
 - 标题 3 备选（玩家场景、游玩转折、具体结论）
 - 封面方案（真实游戏画面、主文案/主视觉/证据标签三级层级）
+- [本地配音](references/research-and-handoff.md#本地配音)支持约 20 秒试听、分句纠音和独立 48 kHz WAV 交付。已有定稿配音时直接沿用。
 - HyperFrames 合成与渲染
 
 ## 配套
@@ -27,3 +28,5 @@ bash install.sh   # 安装到 ~/.claude/skills/ 和 ~/.codex/skills/
 
 ## 依赖
 Node.js 18+、FFmpeg、HyperFrames（`npx hyperframes`）
+
+生成解说时使用本机 audio.cpp、VoxCPM2 和已配置的「我的声音」预设。安装技能不附带私人音色，写稿和沿用已有音轨无需配音软件。
